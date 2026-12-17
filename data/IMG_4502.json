@@ -1,0 +1,70 @@
+{
+  "source_file": "IMG_4502.jpg",
+  "transcription": "Manual copy of the printed bill. The photograph is rotated; this file is the document as printed. Values are as printed.",
+  "supplier": "KESTRIN ENERGY",
+  "document_title": "Electricity bill",
+  "customer": "Lumera Drinks · Attn: Tomas Reyes, finance",
+  "supply_address": "Unit 4, Riverside Industrial Park",
+  "account_number": "30-118-4471",
+  "meter": "EL-7730-1182",
+  "bill_number": "26-120-0388",
+  "bill_date": "03/12/2026",
+  "billing_period": "01/11/2026 to 30/11/2026 (30 days)",
+  "meter_readings": [
+    {
+      "register": "Day",
+      "previous": "6,404,360",
+      "current": "6,697,960",
+      "units": "kWh",
+      "read_type": "E"
+    },
+    {
+      "register": "Night",
+      "previous": "1,406,759",
+      "current": "1,475,659",
+      "units": "kWh",
+      "read_type": "E"
+    },
+    {
+      "register": "Maximum demand",
+      "previous": "",
+      "current": "936",
+      "units": "kW",
+      "read_type": "R"
+    }
+  ],
+  "charges": [
+    {
+      "item": "Day energy 07:00-24:00",
+      "quantity": "293,600 kWh",
+      "rate": "$0.138/kWh",
+      "amount": "$40,516.80"
+    },
+    {
+      "item": "Night energy 00:00-07:00",
+      "quantity": "68,900 kWh",
+      "rate": "$0.088/kWh",
+      "amount": "$6,063.20"
+    },
+    {
+      "item": "Standing charge",
+      "quantity": "30 days",
+      "rate": "$14.00/day",
+      "amount": "$420.00"
+    },
+    {
+      "item": "Demand charge",
+      "quantity": "936 kW",
+      "rate": "$8.50/kW",
+      "amount": "$7,956.00"
+    }
+  ],
+  "total_due": "$54,956.00",
+  "payment_note": "Please pay by 24/12/2026 (21 days after the bill date). Previous balance $0.00.",
+  "footnotes": [
+    "Read type: A = actual read, E = estimated read, R = read remotely by the half-hourly meter.",
+    "Day rate applies 07:00-24:00 every day. Night rate applies 00:00-07:00.",
+    "If a read is estimated, send us a meter reading and we will correct your next bill.",
+    "Kestrin Energy · business customer desk · billing@kestrin-energy.example"
+  ]
+}

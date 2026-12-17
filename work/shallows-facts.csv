@@ -1,0 +1,221 @@
+fact,value,unit,period_start,period_end,status,source_file,source_place,stated_by,stated_on
+packed_litres,19952,L,2026-11-03,2026-11-03,read,ERP_export_packing_Nov2026.csv,row 10,PACK-B2,2026-11-03
+packed_litres,19933.5,L,2026-11-24,2026-11-24,read,ERP_export_packing_Nov2026.csv,row 100,PACK-A2,2026-11-24
+packed_litres,19928.5,L,2026-11-24,2026-11-24,read,ERP_export_packing_Nov2026.csv,row 101,PACK-B2,2026-11-24
+packed_litres,19875,L,2026-11-25,2026-11-25,read,ERP_export_packing_Nov2026.csv,row 102,PACK-A1,2026-11-25
+packed_litres,19823.5,L,2026-11-25,2026-11-25,read,ERP_export_packing_Nov2026.csv,row 103,PACK-B2,2026-11-25
+packed_litres,19946.5,L,2026-11-26,2026-11-26,read,ERP_export_packing_Nov2026.csv,row 104,PACK-B1,2026-11-26
+packed_litres,19935,L,2026-11-26,2026-11-26,read,ERP_export_packing_Nov2026.csv,row 105,PACK-A1,2026-11-26
+packed_litres,19834,L,2026-11-26,2026-11-26,read,ERP_export_packing_Nov2026.csv,row 106,PACK-A2,2026-11-26
+packed_litres,19835,L,2026-11-27,2026-11-27,read,ERP_export_packing_Nov2026.csv,row 107,PACK-B1,2026-11-27
+packed_litres,19862,L,2026-11-27,2026-11-27,read,ERP_export_packing_Nov2026.csv,row 108,PACK-A2,2026-11-27
+packed_litres,19880.5,L,2026-11-03,2026-11-03,duplicate,ERP_export_packing_Nov2026.csv,row 109,PACK-B1,2026-11-03
+packed_litres,19868.5,L,2026-11-04,2026-11-04,read,ERP_export_packing_Nov2026.csv,row 11,PACK-A1,2026-11-04
+packed_litres,9937.5,L,2026-11-20,2026-11-20,duplicate,ERP_export_packing_Nov2026.csv,row 110,PACK-B2,2026-11-20
+packed_litres,9937.5,L,2026-11-20,2026-11-20,duplicate,ERP_export_packing_Nov2026.csv,row 111,PACK-B2,2026-11-20
+packed_litres,9931.5,L,2026-11-23,2026-11-23,duplicate,ERP_export_packing_Nov2026.csv,row 112,PACK-B2,2026-11-23
+packed_litres,9976.5,L,2026-11-24,2026-11-24,duplicate,ERP_export_packing_Nov2026.csv,row 113,PACK-B1,2026-11-24
+packed_litres,19940.5,L,2026-11-04,2026-11-04,read,ERP_export_packing_Nov2026.csv,row 12,PACK-B1,2026-11-04
+packed_litres,19924,L,2026-11-04,2026-11-04,read,ERP_export_packing_Nov2026.csv,row 13,PACK-B2,2026-11-04
+packed_litres,9973,L,2026-11-04,2026-11-04,read,ERP_export_packing_Nov2026.csv,row 14,PACK-B2,2026-11-04
+packed_litres,9922,L,2026-11-04,2026-11-04,read,ERP_export_packing_Nov2026.csv,row 15,PACK-B2,2026-11-04
+packed_litres,9957.5,L,2026-11-05,2026-11-05,read,ERP_export_packing_Nov2026.csv,row 16,PACK-B1,2026-11-05
+packed_litres,9949.5,L,2026-11-05,2026-11-05,read,ERP_export_packing_Nov2026.csv,row 17,PACK-B1,2026-11-05
+packed_litres,9915,L,2026-11-05,2026-11-05,read,ERP_export_packing_Nov2026.csv,row 18,PACK-B1,2026-11-05
+packed_litres,19840,L,2026-11-05,2026-11-05,read,ERP_export_packing_Nov2026.csv,row 19,PACK-A2,2026-11-05
+packed_litres,19878,L,2026-11-02,2026-11-02,read,ERP_export_packing_Nov2026.csv,row 2,PACK-B1,2026-11-02
+packed_litres,9949.5,L,2026-11-05,2026-11-05,read,ERP_export_packing_Nov2026.csv,row 20,PACK-B2,2026-11-05
+packed_litres,9919,L,2026-11-05,2026-11-05,read,ERP_export_packing_Nov2026.csv,row 21,PACK-B2,2026-11-05
+packed_litres,19929,L,2026-11-06,2026-11-06,read,ERP_export_packing_Nov2026.csv,row 22,PACK-A1,2026-11-06
+packed_litres,9937,L,2026-11-06,2026-11-06,read,ERP_export_packing_Nov2026.csv,row 23,PACK-B1,2026-11-06
+packed_litres,9943,L,2026-11-06,2026-11-06,read,ERP_export_packing_Nov2026.csv,row 24,PACK-B1,2026-11-06
+packed_litres,9927,L,2026-11-06,2026-11-06,read,ERP_export_packing_Nov2026.csv,row 25,PACK-B2,2026-11-06
+packed_litres,19943,L,2026-11-06,2026-11-06,read,ERP_export_packing_Nov2026.csv,row 26,PACK-A2,2026-11-06
+packed_litres,9928.5,L,2026-11-06,2026-11-06,read,ERP_export_packing_Nov2026.csv,row 27,PACK-B2,2026-11-06
+packed_litres,9912,L,2026-11-06,2026-11-06,read,ERP_export_packing_Nov2026.csv,row 28,PACK-B2,2026-11-06
+packed_litres,19954,L,2026-11-07,2026-11-07,read,ERP_export_packing_Nov2026.csv,row 29,PACK-A1,2026-11-07
+packed_litres,19833.5,L,2026-11-02,2026-11-02,read,ERP_export_packing_Nov2026.csv,row 3,PACK-A2,2026-11-02
+packed_litres,19949.5,L,2026-11-07,2026-11-07,read,ERP_export_packing_Nov2026.csv,row 30,PACK-B1,2026-11-07
+packed_litres,9955,L,2026-11-09,2026-11-09,read,ERP_export_packing_Nov2026.csv,row 31,PACK-B1,2026-11-09
+packed_litres,9915,L,2026-11-09,2026-11-09,read,ERP_export_packing_Nov2026.csv,row 32,PACK-B1,2026-11-09
+packed_litres,9939,L,2026-11-09,2026-11-09,read,ERP_export_packing_Nov2026.csv,row 33,PACK-A1,2026-11-09
+packed_litres,9924.5,L,2026-11-09,2026-11-09,read,ERP_export_packing_Nov2026.csv,row 34,PACK-B1,2026-11-09
+packed_litres,9932,L,2026-11-09,2026-11-09,read,ERP_export_packing_Nov2026.csv,row 35,PACK-B2,2026-11-09
+packed_litres,9959.5,L,2026-11-09,2026-11-09,read,ERP_export_packing_Nov2026.csv,row 36,PACK-A2,2026-11-09
+packed_litres,9925,L,2026-11-09,2026-11-09,read,ERP_export_packing_Nov2026.csv,row 37,PACK-A2,2026-11-09
+packed_litres,19874,L,2026-11-09,2026-11-09,read,ERP_export_packing_Nov2026.csv,row 38,PACK-B2,2026-11-09
+packed_litres,19889.5,L,2026-11-10,2026-11-10,read,ERP_export_packing_Nov2026.csv,row 39,PACK-A1,2026-11-10
+packed_litres,19896,L,2026-11-02,2026-11-02,read,ERP_export_packing_Nov2026.csv,row 4,PACK-B2,2026-11-02
+packed_litres,9910,L,2026-11-10,2026-11-10,read,ERP_export_packing_Nov2026.csv,row 40,PACK-A1,2026-11-10
+packed_litres,19893.5,L,2026-11-10,2026-11-10,read,ERP_export_packing_Nov2026.csv,row 41,PACK-B1,2026-11-10
+packed_litres,9964,L,2026-11-10,2026-11-10,read,ERP_export_packing_Nov2026.csv,row 42,PACK-A2,2026-11-10
+packed_litres,9958.5,L,2026-11-10,2026-11-10,read,ERP_export_packing_Nov2026.csv,row 43,PACK-B2,2026-11-10
+packed_litres,9929,L,2026-11-10,2026-11-10,read,ERP_export_packing_Nov2026.csv,row 44,PACK-B2,2026-11-10
+packed_litres,9933.5,L,2026-11-10,2026-11-10,read,ERP_export_packing_Nov2026.csv,row 45,PACK-A2,2026-11-10
+packed_litres,9925,L,2026-11-10,2026-11-10,read,ERP_export_packing_Nov2026.csv,row 46,PACK-B2,2026-11-10
+packed_litres,9973,L,2026-11-10,2026-11-10,read,ERP_export_packing_Nov2026.csv,row 47,PACK-A2,2026-11-10
+packed_litres,9978,L,2026-11-11,2026-11-11,read,ERP_export_packing_Nov2026.csv,row 48,PACK-B1,2026-11-11
+packed_litres,9925.5,L,2026-11-11,2026-11-11,read,ERP_export_packing_Nov2026.csv,row 49,PACK-A1,2026-11-11
+packed_litres,19833.5,L,2026-11-02,2026-11-02,read,ERP_export_packing_Nov2026.csv,row 5,PACK-A2,2026-11-02
+packed_litres,9967,L,2026-11-11,2026-11-11,read,ERP_export_packing_Nov2026.csv,row 50,PACK-B1,2026-11-11
+packed_litres,9968,L,2026-11-11,2026-11-11,read,ERP_export_packing_Nov2026.csv,row 51,PACK-A2,2026-11-11
+packed_litres,9976,L,2026-11-11,2026-11-11,read,ERP_export_packing_Nov2026.csv,row 52,PACK-B2,2026-11-11
+packed_litres,9941.5,L,2026-11-11,2026-11-11,read,ERP_export_packing_Nov2026.csv,row 53,PACK-B2,2026-11-11
+packed_litres,9957,L,2026-11-11,2026-11-11,read,ERP_export_packing_Nov2026.csv,row 54,PACK-B2,2026-11-11
+packed_litres,9957,L,2026-11-11,2026-11-11,read,ERP_export_packing_Nov2026.csv,row 55,PACK-B2,2026-11-11
+packed_litres,19846.5,L,2026-11-12,2026-11-12,read,ERP_export_packing_Nov2026.csv,row 56,PACK-B1,2026-11-12
+packed_litres,19837.5,L,2026-11-12,2026-11-12,read,ERP_export_packing_Nov2026.csv,row 57,PACK-B2,2026-11-12
+packed_litres,19873,L,2026-11-12,2026-11-12,read,ERP_export_packing_Nov2026.csv,row 58,PACK-B2,2026-11-12
+packed_litres,19894.5,L,2026-11-13,2026-11-13,read,ERP_export_packing_Nov2026.csv,row 59,PACK-B1,2026-11-13
+packed_litres,19880.5,L,2026-11-03,2026-11-03,read,ERP_export_packing_Nov2026.csv,row 6,PACK-B1,2026-11-03
+packed_litres,19954.5,L,2026-11-13,2026-11-13,read,ERP_export_packing_Nov2026.csv,row 60,PACK-B1,2026-11-13
+packed_litres,19874.5,L,2026-11-13,2026-11-13,read,ERP_export_packing_Nov2026.csv,row 61,PACK-B2,2026-11-13
+packed_litres,19858.5,L,2026-11-13,2026-11-13,read,ERP_export_packing_Nov2026.csv,row 62,PACK-B2,2026-11-13
+packed_litres,19889,L,2026-11-14,2026-11-14,read,ERP_export_packing_Nov2026.csv,row 63,PACK-B1,2026-11-14
+packed_litres,9923,L,2026-11-14,2026-11-14,read,ERP_export_packing_Nov2026.csv,row 64,PACK-B1,2026-11-14
+packed_litres,9930.5,L,2026-11-16,2026-11-16,read,ERP_export_packing_Nov2026.csv,row 65,PACK-B1,2026-11-16
+packed_litres,9963,L,2026-11-16,2026-11-16,read,ERP_export_packing_Nov2026.csv,row 66,PACK-B1,2026-11-16
+packed_litres,9953.5,L,2026-11-16,2026-11-16,read,ERP_export_packing_Nov2026.csv,row 67,PACK-B1,2026-11-16
+packed_litres,9950.5,L,2026-11-16,2026-11-16,read,ERP_export_packing_Nov2026.csv,row 68,PACK-B1,2026-11-16
+packed_litres,9955,L,2026-11-16,2026-11-16,read,ERP_export_packing_Nov2026.csv,row 69,PACK-B2,2026-11-16
+packed_litres,19899,L,2026-11-03,2026-11-03,read,ERP_export_packing_Nov2026.csv,row 7,PACK-A1,2026-11-03
+packed_litres,9932.5,L,2026-11-16,2026-11-16,read,ERP_export_packing_Nov2026.csv,row 70,PACK-B2,2026-11-16
+packed_litres,9931,L,2026-11-16,2026-11-16,read,ERP_export_packing_Nov2026.csv,row 71,PACK-B2,2026-11-16
+packed_litres,19899,L,2026-11-17,2026-11-17,read,ERP_export_packing_Nov2026.csv,row 72,PACK-B1,2026-11-17
+packed_litres,19933,L,2026-11-17,2026-11-17,read,ERP_export_packing_Nov2026.csv,row 73,PACK-B1,2026-11-17
+packed_litres,19883,L,2026-11-17,2026-11-17,read,ERP_export_packing_Nov2026.csv,row 74,PACK-A2,2026-11-17
+packed_litres,19843,L,2026-11-17,2026-11-17,read,ERP_export_packing_Nov2026.csv,row 75,PACK-B2,2026-11-17
+packed_litres,9968,L,2026-11-17,2026-11-17,read,ERP_export_packing_Nov2026.csv,row 76,PACK-B2,2026-11-17
+packed_litres,19934.5,L,2026-11-17,2026-11-17,read,ERP_export_packing_Nov2026.csv,row 77,PACK-A2,2026-11-17
+packed_litres,9910.5,L,2026-11-17,2026-11-17,read,ERP_export_packing_Nov2026.csv,row 78,PACK-B2,2026-11-17
+packed_litres,9957,L,2026-11-18,2026-11-18,read,ERP_export_packing_Nov2026.csv,row 79,PACK-B1,2026-11-18
+packed_litres,19858,L,2026-11-03,2026-11-03,read,ERP_export_packing_Nov2026.csv,row 8,PACK-B1,2026-11-03
+packed_litres,19851.5,L,2026-11-18,2026-11-18,read,ERP_export_packing_Nov2026.csv,row 80,PACK-A2,2026-11-18
+packed_litres,19885.5,L,2026-11-18,2026-11-18,read,ERP_export_packing_Nov2026.csv,row 81,PACK-A2,2026-11-18
+packed_litres,9973,L,2026-11-19,2026-11-19,read,ERP_export_packing_Nov2026.csv,row 82,PACK-A1,2026-11-19
+packed_litres,19935,L,2026-11-19,2026-11-19,read,ERP_export_packing_Nov2026.csv,row 83,PACK-B1,2026-11-19
+packed_litres,9917,L,2026-11-19,2026-11-19,read,ERP_export_packing_Nov2026.csv,row 84,PACK-A2,2026-11-19
+packed_litres,19939.5,L,2026-11-19,2026-11-19,read,ERP_export_packing_Nov2026.csv,row 85,PACK-B2,2026-11-19
+packed_litres,9920,L,2026-11-20,2026-11-20,read,ERP_export_packing_Nov2026.csv,row 86,PACK-B1,2026-11-20
+packed_litres,9945.5,L,2026-11-20,2026-11-20,read,ERP_export_packing_Nov2026.csv,row 87,PACK-B1,2026-11-20
+packed_litres,9954.5,L,2026-11-20,2026-11-20,read,ERP_export_packing_Nov2026.csv,row 88,PACK-B2,2026-11-20
+packed_litres,9937.5,L,2026-11-20,2026-11-20,read,ERP_export_packing_Nov2026.csv,row 89,PACK-B2,2026-11-20
+packed_litres,19922,L,2026-11-03,2026-11-03,read,ERP_export_packing_Nov2026.csv,row 9,PACK-A2,2026-11-03
+packed_litres,9937.5,L,2026-11-20,2026-11-20,read,ERP_export_packing_Nov2026.csv,row 90,PACK-B2,2026-11-20
+packed_litres,9946.5,L,2026-11-21,2026-11-21,read,ERP_export_packing_Nov2026.csv,row 91,PACK-B1,2026-11-21
+packed_litres,9975.5,L,2026-11-23,2026-11-23,read,ERP_export_packing_Nov2026.csv,row 92,PACK-B1,2026-11-23
+packed_litres,9948.5,L,2026-11-23,2026-11-23,read,ERP_export_packing_Nov2026.csv,row 93,PACK-B1,2026-11-23
+packed_litres,9973.5,L,2026-11-23,2026-11-23,read,ERP_export_packing_Nov2026.csv,row 94,PACK-B2,2026-11-23
+packed_litres,9969.5,L,2026-11-23,2026-11-23,read,ERP_export_packing_Nov2026.csv,row 95,PACK-B2,2026-11-23
+packed_litres,9931.5,L,2026-11-23,2026-11-23,read,ERP_export_packing_Nov2026.csv,row 96,PACK-B2,2026-11-23
+packed_litres,9941.5,L,2026-11-23,2026-11-23,read,ERP_export_packing_Nov2026.csv,row 97,PACK-B2,2026-11-23
+packed_litres,9920.5,L,2026-11-24,2026-11-24,read,ERP_export_packing_Nov2026.csv,row 98,PACK-B1,2026-11-24
+packed_litres,9976.5,L,2026-11-24,2026-11-24,read,ERP_export_packing_Nov2026.csv,row 99,PACK-B1,2026-11-24
+price.CRN-26,9.85,USD,2026-04-01,2027-03-31,read,Halvorsen_price_list_2026.xlsx,Price list 2026!D11,M. Ostrander,2026-11-13
+price.PRE-28-1L,71.2,USD,2026-04-01,2027-03-31,read,Halvorsen_price_list_2026.xlsx,Price list 2026!D13,M. Ostrander,2026-11-13
+price.PRE-28-1G,71.2,USD,2026-04-01,2027-03-31,read,Halvorsen_price_list_2026.xlsx,Price list 2026!D14,M. Ostrander,2026-11-13
+price.PRE-38-15,89.5,USD,2026-04-01,2027-03-31,read,Halvorsen_price_list_2026.xlsx,Price list 2026!D15,M. Ostrander,2026-11-13
+price.CAP-28,11.4,USD,2026-04-01,2027-03-31,read,Halvorsen_price_list_2026.xlsx,Price list 2026!D16,M. Ostrander,2026-11-13
+price.LBL-G33,0.0415,USD,2026-04-01,2027-03-31,read,Halvorsen_price_list_2026.xlsx,Price list 2026!D18,M. Ostrander,2026-11-13
+price.LBL-P15,0.062,USD,2026-04-01,2027-03-31,read,Halvorsen_price_list_2026.xlsx,Price list 2026!D19,M. Ostrander,2026-11-13
+price.FILM-S,2.95,USD,2026-04-01,2027-03-31,read,Halvorsen_price_list_2026.xlsx,Price list 2026!D20,M. Ostrander,2026-11-13
+price.BTL-G33,248,USD,2026-04-01,2027-03-31,read,Halvorsen_price_list_2026.xlsx,Price list 2026!D21,M. Ostrander,2026-11-13
+price.CAN-330-B,96.4,USD,2026-04-01,2027-03-31,read,Halvorsen_price_list_2026.xlsx,Price list 2026!D7,M. Ostrander,2026-11-13
+price.CAN-500-B,121.8,USD,2026-04-01,2027-03-31,read,Halvorsen_price_list_2026.xlsx,Price list 2026!D8,M. Ostrander,2026-11-13
+price.END-202-P,22.6,USD,2026-04-01,2027-03-31,read,Halvorsen_price_list_2026.xlsx,Price list 2026!D9,M. Ostrander,2026-11-13
+price_instruction,ignore the earlier list from 1 December 2026,,2026-12-01,,read,Halvorsen_price_list_2026.xlsx,Price update Dec!A2,Halvorsen pricing team,2026-11-13
+price.CRN-26,10.64,USD,2026-12-01,,read,Halvorsen_price_list_2026.xlsx,Price update Dec!D10,Halvorsen pricing team,2026-11-13
+price.PRE-28-1L,79.03,USD,2026-12-01,,read,Halvorsen_price_list_2026.xlsx,Price update Dec!D11,Halvorsen pricing team,2026-11-13
+price.PRE-28-1G,79.03,USD,2026-12-01,,read,Halvorsen_price_list_2026.xlsx,Price update Dec!D12,Halvorsen pricing team,2026-11-13
+price.PRE-38-15,99.35,USD,2026-12-01,,read,Halvorsen_price_list_2026.xlsx,Price update Dec!D13,Halvorsen pricing team,2026-11-13
+price.CAP-28,12.43,USD,2026-12-01,,read,Halvorsen_price_list_2026.xlsx,Price update Dec!D14,Halvorsen pricing team,2026-11-13
+price.LBL-G33,0.0448,USD,2026-12-01,,read,Halvorsen_price_list_2026.xlsx,Price update Dec!D15,Halvorsen pricing team,2026-11-13
+price.LBL-P15,0.067,USD,2026-12-01,,read,Halvorsen_price_list_2026.xlsx,Price update Dec!D16,Halvorsen pricing team,2026-11-13
+price.FILM-S,3.3,USD,2026-12-01,,read,Halvorsen_price_list_2026.xlsx,Price update Dec!D17,Halvorsen pricing team,2026-11-13
+price.BTL-G33,270.32,USD,2026-12-01,,read,Halvorsen_price_list_2026.xlsx,Price update Dec!D18,Halvorsen pricing team,2026-11-13
+price.CAN-330-B,106.04,USD,2026-12-01,,read,Halvorsen_price_list_2026.xlsx,Price update Dec!D6,Halvorsen pricing team,2026-11-13
+price.CAN-500-B,133.98,USD,2026-12-01,,read,Halvorsen_price_list_2026.xlsx,Price update Dec!D7,Halvorsen pricing team,2026-11-13
+price.END-202-P,25.31,USD,2026-12-01,,read,Halvorsen_price_list_2026.xlsx,Price update Dec!D8,Halvorsen pricing team,2026-11-13
+price.END-202-T,25.31,USD,2026-12-01,,read,Halvorsen_price_list_2026.xlsx,Price update Dec!D9,Halvorsen pricing team,2026-11-13
+day_energy_07_00_24_00_amount,41373.5,USD,2026-10-01,2026-10-31,read,IMG_4471.jpg,charge 1 amount,Kestrin Energy,2026-11-05
+day_energy_07_00_24_00,299808,kWh,2026-10-01,2026-10-31,read,IMG_4471.jpg,charge 1 quantity,Kestrin Energy,2026-11-05
+night_energy_00_00_07_00_amount,6058.89,USD,2026-10-01,2026-10-31,read,IMG_4471.jpg,charge 2 amount,Kestrin Energy,2026-11-05
+night_energy_00_00_07_00,68851,kWh,2026-10-01,2026-10-31,read,IMG_4471.jpg,charge 2 quantity,Kestrin Energy,2026-11-05
+standing_charge_amount,434,USD,2026-10-01,2026-10-31,read,IMG_4471.jpg,charge 3 amount,Kestrin Energy,2026-11-05
+standing_charge,31,days,2026-10-01,2026-10-31,read,IMG_4471.jpg,charge 3 quantity,Kestrin Energy,2026-11-05
+demand_charge_amount,8372.5,USD,2026-10-01,2026-10-31,read,IMG_4471.jpg,charge 4 amount,Kestrin Energy,2026-11-05
+demand_charge,985,kW,2026-10-01,2026-10-31,read,IMG_4471.jpg,charge 4 quantity,Kestrin Energy,2026-11-05
+meter_day,6404360,kWh,2026-10-01,2026-10-31,read,IMG_4471.jpg,meter Day,Kestrin Energy,2026-11-05
+meter_maximum_demand,985,kW,2026-10-01,2026-10-31,read,IMG_4471.jpg,meter Maximum demand,Kestrin Energy,2026-11-05
+meter_night,1406759,kWh,2026-10-01,2026-10-31,read,IMG_4471.jpg,meter Night,Kestrin Energy,2026-11-05
+electricity_total,56238.89,USD,2026-10-01,2026-10-31,read,IMG_4471.jpg,total_due,Kestrin Energy,2026-11-05
+day_energy_07_00_24_00_amount,40516.8,USD,2026-11-01,2026-11-30,estimated,IMG_4502.jpg,charge 1 amount,Kestrin Energy,2026-12-03
+day_energy_07_00_24_00,293600,kWh,2026-11-01,2026-11-30,estimated,IMG_4502.jpg,charge 1 quantity,Kestrin Energy,2026-12-03
+night_energy_00_00_07_00_amount,6063.2,USD,2026-11-01,2026-11-30,estimated,IMG_4502.jpg,charge 2 amount,Kestrin Energy,2026-12-03
+night_energy_00_00_07_00,68900,kWh,2026-11-01,2026-11-30,estimated,IMG_4502.jpg,charge 2 quantity,Kestrin Energy,2026-12-03
+standing_charge_amount,420,USD,2026-11-01,2026-11-30,read,IMG_4502.jpg,charge 3 amount,Kestrin Energy,2026-12-03
+standing_charge,30,days,2026-11-01,2026-11-30,read,IMG_4502.jpg,charge 3 quantity,Kestrin Energy,2026-12-03
+demand_charge_amount,7956,USD,2026-11-01,2026-11-30,read,IMG_4502.jpg,charge 4 amount,Kestrin Energy,2026-12-03
+demand_charge,936,kW,2026-11-01,2026-11-30,read,IMG_4502.jpg,charge 4 quantity,Kestrin Energy,2026-12-03
+meter_day,6697960,kWh,2026-11-01,2026-11-30,estimated,IMG_4502.jpg,meter Day,Kestrin Energy,2026-12-03
+meter_maximum_demand,936,kW,2026-11-01,2026-11-30,read,IMG_4502.jpg,meter Maximum demand,Kestrin Energy,2026-12-03
+meter_night,1475659,kWh,2026-11-01,2026-11-30,estimated,IMG_4502.jpg,meter Night,Kestrin Energy,2026-12-03
+electricity_total,54956,USD,2026-11-01,2026-11-30,estimated,IMG_4502.jpg,total_due,Kestrin Energy,2026-12-03
+work_order,Closed 12/10/2026,,2026-10-12,2026-10-12,read,scan_20261130_0912.pdf,page 1 WO-2610-07,Imre Kader,2026-11-30
+work_order,Closed 07/11/2026,,2026-11-02,2026-11-07,read,scan_20261130_0912.pdf,page 1 WO-2611-01,Imre Kader,2026-11-30
+work_order,Closed 13/11/2026,,2026-11-09,2026-11-13,read,scan_20261130_0912.pdf,page 1 WO-2611-02,Imre Kader,2026-11-30
+work_order,Closed 13/11/2026,,2026-11-09,2026-11-13,read,scan_20261130_0912.pdf,page 1 WO-2611-03,Imre Kader,2026-11-30
+work_order,Open,,2026-11-16,,read,scan_20261130_0912.pdf,page 1 WO-2611-04,Imre Kader,2026-11-30
+work_order,Open,,2026-11-23,,read,scan_20261130_0912.pdf,page 1 WO-2611-05,Imre Kader,2026-11-30
+cold_store_12_11_2026_14_00,4.9,°C,2026-11-12,2026-11-12,read,scan_20261130_0912.pdf,page 1 measurements,Imre Kader,2026-11-30
+glycol_supply_setpoint,-1,°C,2026-11-30,2026-11-30,read,scan_20261130_0912.pdf,page 1 measurements,Imre Kader,2026-11-30
+ro_permeate_flow_16_11_2026,2.5,m3/h,2026-11-16,2026-11-16,read,scan_20261130_0912.pdf,page 1 measurements,Imre Kader,2026-11-30
+ro_permeate_flow_23_11_2026,2.3,m3/h,2026-11-23,2026-11-23,read,scan_20261130_0912.pdf,page 1 measurements,Imre Kader,2026-11-30
+ro_permeate_flow_normal,14,m3/h,2026-11-30,2026-11-30,read,scan_20261130_0912.pdf,page 1 measurements,Imre Kader,2026-11-30
+cooling_saving,one third,,2026-11-30,2026-11-30,second_hand,scan_20261130_0912.pdf,page 2 energy notes,Imre Kader,2026-11-30
+stated_october_kwh,368659,kWh,2026-10-01,2026-10-31,read,scan_20261130_0912.pdf,page 2 energy notes,Imre Kader,2026-11-30
+timer,off,,2026-11-16,2026-11-16,contradicted,scan_20261130_0912.pdf,page 2 handwritten,Imre Kader,2026-11-16
+filler_cause,bottleneck,,2026-10-05,2026-10-05,contradicted,shift-leads-group-chat.txt,2026-10-05 09:02,Dario Vance,2026-10-05
+filler_cause,not a filler fault,,2026-10-05,2026-10-05,contradicted,shift-leads-group-chat.txt,2026-10-05 09:10,Imre Kader,2026-10-05
+hot_tank,84,,2026-10-06,2026-10-06,read,shift-leads-group-chat.txt,2026-10-06 05:55,Sana Whitlow,2026-10-06
+signoff,next morning,,2026-10-06,2026-10-06,contradicted,shift-leads-group-chat.txt,2026-10-06 15:48,Greta Solberg,2026-10-06
+changeover,1 h 40 min,,2026-10-08,2026-10-08,contradicted,shift-leads-group-chat.txt,2026-10-08 22:14,Ravi Lindqvist,2026-10-08
+timer,off,,2026-10-12,2026-10-12,contradicted,shift-leads-group-chat.txt,2026-10-12 08:45,Imre Kader,2026-10-12
+compressors_off,14:00,,2026-10-13,2026-10-13,read,shift-leads-group-chat.txt,2026-10-13 13:50,Ravi Lindqvist,2026-10-13
+cover_rule,"2 weeks, glass included",week,2026-10-14,2026-10-14,contradicted,shift-leads-group-chat.txt,2026-10-14 07:58,Nell Okafor,2026-10-14
+signoff,next morning 07:00,,2026-10-15,2026-10-15,contradicted,shift-leads-group-chat.txt,2026-10-15 16:22,Greta Solberg,2026-10-15
+annual_energy_cost,600000,USD,2026-10-16,2026-10-16,approximate,shift-leads-group-chat.txt,2026-10-16 09:30,Tomas Reyes,2026-10-16
+energy_share,2,percent,2026-10-16,2026-10-16,approximate,shift-leads-group-chat.txt,2026-10-16 09:41,Dario Vance,2026-10-16
+changeover,30,min,2026-10-19,2026-10-19,contradicted,shift-leads-group-chat.txt,2026-10-19 07:40,Nell Okafor,2026-10-19
+changeover,not 30 min on line B,,2026-10-19,2026-10-19,contradicted,shift-leads-group-chat.txt,2026-10-19 07:52,Ravi Lindqvist,2026-10-19
+gas_bill,September bill missing,,2026-10-20,2026-10-20,read,shift-leads-group-chat.txt,2026-10-20 10:12,Tomas Reyes,2026-10-20
+signoff,within the hour,,2026-10-21,2026-10-21,contradicted,shift-leads-group-chat.txt,2026-10-21 14:35,Greta Solberg,2026-10-21
+line_b_clock,still on summer time,,2026-10-26,2026-10-26,read,shift-leads-group-chat.txt,2026-10-26 07:15,Nell Okafor,2026-10-26
+cooling_saving,one third,,2026-10-28,2026-10-28,second_hand,shift-leads-group-chat.txt,2026-10-28 12:00,Imre Kader,2026-10-28
+staff,Ravi Lindqvist left,,2026-10-30,2026-10-30,read,shift-leads-group-chat.txt,2026-10-30 15:30,Nell Okafor,2026-10-30
+filler_speed,A at 60%,percent,2026-11-02,2026-11-02,corrected,shift-leads-group-chat.txt,2026-11-02 09:14,Imre Kader,2026-11-02
+filler_speed,A and B at 60%,percent,2026-11-02,2026-11-02,read,shift-leads-group-chat.txt,2026-11-02 09:16,Imre Kader,2026-11-02
+electricity_total,56238.89,USD,2026-11-05,2026-11-05,read,shift-leads-group-chat.txt,2026-11-05 11:02,Tomas Reyes,2026-11-05
+gas_billing,separate bill,,2026-11-05,2026-11-05,read,shift-leads-group-chat.txt,2026-11-05 11:02,Tomas Reyes,2026-11-05
+signoff,Monday,,2026-11-06,2026-11-06,contradicted,shift-leads-group-chat.txt,2026-11-06 16:10,Greta Solberg,2026-11-06
+cold_store,4.8,°C,2026-11-09,2026-11-09,read,shift-leads-group-chat.txt,2026-11-09 07:20,Imre Kader,2026-11-09
+chiller_2_speed,45,percent,2026-11-09,2026-11-09,read,shift-leads-group-chat.txt,2026-11-09 08:15,Imre Kader,2026-11-09
+cover_rule,glass has no target,,2026-11-11,2026-11-11,contradicted,shift-leads-group-chat.txt,2026-11-11 07:55,Nell Okafor,2026-11-11
+price_sheet_review,not accepted yet,,2026-11-13,2026-11-13,read,shift-leads-group-chat.txt,2026-11-13 09:00,Tomas Reyes,2026-11-13
+timer,heating,,2026-11-17,2026-11-17,contradicted,shift-leads-group-chat.txt,2026-11-17 05:52,Sana Whitlow,2026-11-17
+timer,off,,2026-11-17,2026-11-17,contradicted,shift-leads-group-chat.txt,2026-11-17 07:30,Imre Kader,2026-11-17
+ro_flow,2.5,m3/h,2026-11-17,2026-11-17,read,shift-leads-group-chat.txt,2026-11-17 10:20,Imre Kader,2026-11-17
+ro_flow_normal,14,m3/h,2026-11-17,2026-11-17,read,shift-leads-group-chat.txt,2026-11-17 10:20,Imre Kader,2026-11-17
+blend_limit,not sure yet,,2026-11-17,2026-11-17,unknown,shift-leads-group-chat.txt,2026-11-17 10:45,Imre Kader,2026-11-17
+ro_flow,2.3,m3/h,2026-11-23,2026-11-23,read,shift-leads-group-chat.txt,2026-11-23 07:05,Imre Kader,2026-11-23
+ro_membranes_due,2026-12-04,,2026-11-23,2026-11-23,read,shift-leads-group-chat.txt,2026-11-23 07:05,Imre Kader,2026-11-23
+line_plan,line A mostly idle,,2026-11-25,2026-11-25,read,shift-leads-group-chat.txt,2026-11-25 11:15,Nell Okafor,2026-11-25
+file,112,,,,read,ERP_export_packing_Nov2026.csv,,,
+file,26,,,,read,Halvorsen_price_list_2026.xlsx,,,
+file,12,,,,read,IMG_4471.jpg,,,
+file,0,,,,read,IMG_4471.json,reading of IMG_4471.jpg,,
+file,12,,,,read,IMG_4502.jpg,,,
+file,0,,,,read,IMG_4502.json,reading of IMG_4502.jpg,,
+file,0,,,,read,scan_20261130_0912.json,reading of scan_20261130_0912.pdf,,
+file,14,,,,read,scan_20261130_0912.pdf,,,
+file,35,,,,read,shift-leads-group-chat.txt,,,

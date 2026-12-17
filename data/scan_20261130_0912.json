@@ -1,0 +1,59 @@
+{
+  "source_file": "scan_20261130_0912.pdf",
+  "transcription": "Manual copy of the scanned report. The PDF has no text layer. Typed text and the handwritten note are kept apart. Values are as printed.",
+  "pages": [
+    {
+      "page": 1,
+      "header": [
+        "Lumera Drinks",
+        "Maintenance and energy report · November 2026",
+        "Prepared by: Imre Kader, maintenance and energy lead",
+        "Report date: 30/11/2026"
+      ],
+      "sections": [
+        {
+          "title": "1. Work orders this month",
+          "columns": ["WO", "Opened", "Asset", "Fault", "Action", "Status"],
+          "rows": [
+            ["WO-2610-07", "12/10/2026", "Hot-water tank", "Heats on Sundays", "Timer set to off again", "Closed 12/10/2026"],
+            ["WO-2611-01", "02/11/2026", "Filler A and B", "Valves worn, speed 60%", "New valves fitted 07/11", "Closed 07/11/2026"],
+            ["WO-2611-02", "09/11/2026", "Chiller 1", "Tripped, out", "Reset, back in service", "Closed 13/11/2026"],
+            ["WO-2611-03", "09/11/2026", "Chiller 2", "Low charge, at 45%", "Leak repaired, recharged", "Closed 13/11/2026"],
+            ["WO-2611-04", "16/11/2026", "RO unit", "Membranes fouled", "CIP 20/11, no gain", "Open"],
+            ["WO-2611-05", "23/11/2026", "RO unit", "Permeate 2.3 m3/h", "Membranes due 04/12/2026", "Open"]
+          ]
+        },
+        {
+          "title": "2. Measurements",
+          "rows": [
+            {"label": "RO permeate flow, normal", "value": "14.0 m3/h"},
+            {"label": "RO permeate flow, 16/11/2026", "value": "2.5 m3/h"},
+            {"label": "RO permeate flow, 23/11/2026", "value": "2.3 m3/h"},
+            {"label": "Glycol supply setpoint", "value": "-1.0 °C"},
+            {"label": "Cold store, 12/11/2026 14:00", "value": "4.9 °C"}
+          ]
+        }
+      ],
+      "footer": "page 1 of 2"
+    },
+    {
+      "page": 2,
+      "header": [
+        "Maintenance and energy report · November 2026"
+      ],
+      "sections": [
+        {
+          "title": "3. Energy notes",
+          "paragraphs": [
+            "Cooling job of 20/07/2026: glycol supply setpoint changed from -2.0 °C to -1.0 °C, and the chiller bypass valve repaired.",
+            "Saving from the cooling job: about one third less cooling energy (figure from the assistant pilot report, September 2026).",
+            "Electricity, October 2026: 368,659 kWh on the bill."
+          ]
+        }
+      ],
+      "signed": "Signed: I. Kader",
+      "handwritten_note": "Tank timer checked again 16/11. It is off. IK",
+      "footer": "page 2 of 2"
+    }
+  ]
+}
